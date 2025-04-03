@@ -1,5 +1,3 @@
-# Usage
-
 This guide explains how to use nest-config-loader in your NestJS application after installation.
 
 ## Accessing Configuration
