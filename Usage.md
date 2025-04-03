@@ -35,7 +35,6 @@ export class AppService {
 The `ConfigService` provides the following methods:
 
 - `get<T>(key: string, defaultValue?: T): T` - Get a configuration value by key with an optional default value
-- `getOptional<T>(key: string): T | undefined` - Get a configuration value by key or `undefined` if not found
 
 ## Method 2: Direct Access with getConfig
 
@@ -114,7 +113,6 @@ const port = getConfig<number>('app.port', 3000);
 When a configuration key is not found:
 
 - `ConfigService.get()` without a default value will throw an error
-- `ConfigService.getOptional()` will return `undefined`
 - `getConfig()` will return `undefined`
 
 ```typescript
@@ -122,7 +120,6 @@ When a configuration key is not found:
 const apiKey = configService.get<string>('api.key');
 
 // Will return undefined if 'api.key' doesn't exist
-const apiKey = configService.getOptional<string>('api.key');
 
 // Will return undefined if 'api.key' doesn't exist
 const apiKey = getConfig<string>('api.key');
