@@ -1,1 +1,1 @@
-### By Gulyaev Sarvar
+### By Sarvar Gulyaev
